@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="راه‌های ارتباط با من برای همکاری و پروژه‌های برنامه‌نویسی">
+    <title>ارتباط با من | MyPortfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <a href="index.html" class="logo">MyPortfolio<span>.</span></a>
+
+        <nav class="navbar">
+            <a href="index.html">خانه</a>
+            <a href="about.html">درباره من</a>
+            <a href="skills.html">مهارت‌ها</a>
+            <a href="projects.html">نمونه‌کارها</a>
+            <a href="contact.html" class="active">ارتباط با من</a>
+        </nav>
+
+        <div class="header-actions">
+
+            <button class="theme-btn" id="themeBtn" aria-label="تغییر تم">
+                <span class="sun-icon">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="4"/>
+                        <path d="M12 2v2 M12 20v2 M4.93 4.93l1.42 1.42 M17.65 17.65l1.42 1.42 M2 12h2 M20 12h2 M4.93 19.07l1.42-1.42 M17.65 6.35l1.42-1.42"/>
+                    </svg>
+                </span>
+
+                <span class="moon-icon">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5 A8.5 8.5 0 1 0 20.5 14.5Z"/>
+                    </svg>
+                </span>
+            </button>
+
+            <button class="language-btn">
+                <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="9"/>
+                    <path d="M3 12h18 M12 3a15 15 0 0 1 0 18 M12 3a15 15 0 0 0 0 18"/>
+                </svg>
+                <span>EN</span>
+                <svg class="language-arrow" viewBox="0 0 24 24">
+                    <path d="m6 9 6 6 6-6"/>
+                </svg>
+            </button>
+
+        </div>
+
+        <button class="menu-btn" id="menuBtn" aria-label="باز کردن منو">☰</button>
+
+    </header>
+
+
+    <!-- Contact Section -->
+    <main>
+
+        <section class="contact contact-page">
+
+            <div class="section-title reveal">
+                <span>GET IN TOUCH</span>
+                <h2>ارتباط با من</h2>
+                <p>ایده‌ای داری؟ بیا درباره‌اش صحبت کنیم!</p>
+            </div>
+
+
+            <div class="contact-container">
+
+                <!-- Contact Information -->
+                <div class="contact-info reveal">
+
+                    <span class="contact-label">LET'S CONNECT</span>
+
+                    <h3>
+                        آماده‌ام برای
+                        <span>همکاری‌های جدید</span>
+                    </h3>
+
+                    <p class="contact-description">
+                        اگر ایده‌ای برای ساخت یک وب‌سایت، توسعه نرم‌افزار
+                        یا یک پروژه خلاقانه داری، خوشحال می‌شم درباره‌اش
+                        بیشتر بدونم.
+                    </p>
+
+                    <div class="contact-note">
+                        <span class="contact-note-icon">✦</span>
+                        <div>
+                            <h4>بیایید چیزی متفاوت بسازیم</h4>
+                            <p>هر پروژه بزرگ، با یک گفت‌وگوی ساده شروع می‌شود.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper reveal">
+
+                    <div class="form-heading">
+                        <h3>یک پیام برای من بفرست</h3>
+                        <p>فرم زیر رو تکمیل کن تا درباره ایده‌ات بیشتر بدونم.</p>
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+                                <label for="name">نام شما</label>
+                                <input
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    placeholder="نام خود را وارد کنید"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">ایمیل</label>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="example@email.com"
+                                    required
+                                >
+                            </div>
+
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">موضوع پیام</label>
+                            <input
+                                type="text"
+                                id="subject"
+                                name="subject"
+                                placeholder="موضوع پیام شما"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">پیام شما</label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="5"
+                                placeholder="ایده یا پیام خود را اینجا بنویسید..."
+                                required
+                            ></textarea>
+                        </div>
+
+                        <button type="submit" class="contact-submit">
+                            ارسال پیام
+                            <span>←</span>
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>وب‌سایت شخصی من</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   <header class="header">
+
+    <a href="index.html" class="logo">
+        MyPortfolio<span>.</span>
+    </a>
+
+    <nav class="navbar">
+        <a href="index.html" class="active">خانه</a>
+        <a href="about.html">درباره من</a>
+        <a href="skills.html">مهارت‌ها</a>
+        <a href="projects.html">نمونه‌کارها</a>
+        <a href="contact.html">ارتباط با من</a>
+    </nav>
+<div class="header-actions">
+
+   <button class="theme-btn" id="themeBtn" aria-label="تغییر تم">
+
+    <span class="sun-icon">
+        <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2 M12 20v2 M4.93 4.93l1.42 1.42
+            M17.65 17.65l1.42 1.42 M2 12h2 M20 12h2
+            M4.93 19.07l1.42-1.42 M17.65 6.35l1.42-1.42"/>
+        </svg>
+    </span>
+
+    <span class="moon-icon">
+        <svg viewBox="0 0 24 24">
+            <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5
+            A8.5 8.5 0 1 0 20.5 14.5Z"/>
+        </svg>
+    </span>
+
+</button>
+
+    <button class="language-btn">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M3 12h18 M12 3a15 15 0 0 1 0 18
+        M12 3a15 15 0 0 0 0 18"/>
+    </svg>
+
+    <span>EN</span>
+
+    <svg class="language-arrow" viewBox="0 0 24 24">
+        <path d="m6 9 6 6 6-6"/>
+    </svg>
+</button>
+
+</div>
+
+</header>
+
+<main>
+    
+
+<section class="hero">
+
+    <!-- بخش معرفی -->
+    <div class="hero-content">
+
+        <p class="welcome">سلام، خوش اومدی 👋</p>
+
+        <h1>
+            من <span>معین</span> هستم
+        </h1>
+
+        <h2>توسعه‌دهنده نرم‌افزار و علاقه‌مند به وب</h2>
+
+        <p class="description">
+            به دنیای برنامه‌نویسی و تکنولوژی علاقه دارم.
+            تجربه همکاری در پروژه‌های تیمی، توسعه بازی با Unity
+            و طراحی رابط کاربری رو دارم.
+            همیشه دنبال یادگیری چیزهای جدید و تبدیل ایده‌ها
+            به محصولات کاربردی هستم.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="projects.html" class="btn primary-btn">
+                مشاهده نمونه‌کارها
+            </a>
+
+            <a href="contact.html" class="btn secondary-btn">
+                ارتباط با من
+            </a>
+        </div>
+
+    </div>
+
+    <!-- بخش تصویر و کدنویسی -->
+    <div class="hero-visual">
+
+        <div class="portrait">
+            <div class="portrait-placeholder">
+                <span>YOUR PHOTO</span>
+            </div>
+            <div class="portrait-glow"></div>
+        </div>
+
+        <div class="code-card">
+
+            <div class="code-header">
+                <div class="window-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <span>about-me.js</span>
+            </div>
+
+            <div class="code-content">
+                <p><span class="purple">const</span> developer = {</p>
+
+                <p class="indent">
+                    <span class="blue">name</span>:
+                    <span class="green">"Moein"</span>,
+                </p>
+
+                <p class="indent">
+                    <span class="blue">role</span>:
+                    <span class="green">"Software Developer"</span>,
+                </p>
+
+                <p class="indent">
+                    <span class="blue">interests</span>: [
+                    <span class="green">"Web"</span>,
+                    <span class="green">"Unity"</span>
+                    ],
+                </p>
+
+                <p class="indent">
+                    <span class="blue">passion</span>:
+                    <span class="green">"Coding"</span>,
+                </p>
+
+                <p class="indent">
+                    <span class="blue">goal</span>:
+                    <span class="green">"Keep Learning"</span>
+                </p>
+
+                <p>};</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="about" id="about">
+
+    <div class="section-title">
+        <span>ABOUT ME</span>
+        <h2>درباره من</h2>
+        <p>کمی بیشتر با من آشنا شو</p>
+    </div>
+
+    <div class="about-container">
+
+        <div class="about-text">
+            <h3>علاقه‌مند به دنیای <span>تکنولوژی</span></h3>
+
+            <p>
+                من معین هستم و به برنامه‌نویسی، طراحی وب
+                و یادگیری فناوری‌های جدید علاقه دارم.
+                هدفم اینه که مهارت‌هام رو توسعه بدم و
+                پروژه‌های کاربردی و خلاقانه بسازم.
+            </p>
+
+            <p>
+                در حال حاضر روی یادگیری HTML، CSS و JavaScript
+                تمرکز دارم و از تجربه کردن چیزهای جدید لذت می‌برم.
+            </p>
+
+            <a href="#contact" class="btn primary-btn">
+                بیا با هم در ارتباط باشیم
+            </a>
+        </div>
+
+        <div class="about-info">
+
+            <div class="info-item">
+                <span>01</span>
+                <div>
+                    <h4>یادگیری مداوم</h4>
+                    <p>همیشه در حال یادگیری و پیشرفت</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span>02</span>
+                <div>
+                    <h4>علاقه به برنامه‌نویسی</h4>
+                    <p>ساخت ایده‌ها با کدنویسی</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span>03</span>
+                <div>
+                    <h4>خلاقیت و تجربه</h4>
+                    <p>تلاش برای ساخت تجربه‌های بهتر</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Skills Preview Section -->
+
+<section class="skills" id="skills">
+
+    <div class="section-title">
+        <span>MY SKILLS</span>
+        <h2>مهارت‌های من</h2>
+        <p>نگاهی کوتاه به ابزارها و زبان‌هایی که با آن‌ها کار می‌کنم</p>
+    </div>
+
+    <div class="skills-container preview-skills">
+
+        <div class="skill-category">
+            <div class="category-heading">
+                <span class="category-icon">&lt;/&gt;</span>
+                <h3>توسعه وب</h3>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-top">
+                    <h4>HTML</h4>
+                    <span>Intermediate</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-top">
+                    <h4>CSS</h4>
+                    <span>Intermediate</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-top">
+                    <h4>JavaScript</h4>
+                    <span>Intermediate</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="skill-category">
+            <div class="category-heading">
+                <span class="category-icon">{ }</span>
+                <h3>زبان‌های برنامه‌نویسی</h3>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-top">
+                    <h4>Python</h4>
+                    <span class="advanced">Advanced</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-top">
+                    <h4>C++</h4>
+                    <span>Intermediate</span>
+                </div>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-top">
+                    <h4>Java و C#</h4>
+                    <span>Intermediate / Basic</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="preview-action">
+        <a href="skills.html" class="btn primary-btn">
+            مشاهده تمام مهارت‌ها
+        </a>
+    </div>
+
+</section>
+
+<!-- Projects Preview Section -->
+
+<section class="projects" id="projects">
+
+    <div class="section-title">
+        <span>MY WORK</span>
+        <h2>نمونه‌کارهای من</h2>
+        <p>گزیده‌ای از تجربه‌های من در توسعه نرم‌افزار و بازی</p>
+    </div>
+
+    <div class="projects-container preview-projects">
+
+        <article class="project-card">
+            <div class="project-image">
+                <span>01</span>
+                <div class="project-symbol">3D</div>
+            </div>
+
+            <div class="project-info">
+                <span class="project-type">GAME DEVELOPMENT</span>
+                <h3>بازی‌های شبیه‌سازی سه‌بعدی</h3>
+
+                <p>
+                    مشارکت تیمی در توسعه بازی‌های شبیه‌سازی
+                    سه‌بعدی با استفاده از Unity و C#.
+                </p>
+
+                <div class="project-tags">
+                    <span>Unity</span>
+                    <span>C#</span>
+                    <span>3D</span>
+                </div>
+
+                <span class="project-role">
+                    نقش من: برنامه‌نویسی
+                </span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <span>02</span>
+                <div class="project-symbol">🎮</div>
+            </div>
+
+            <div class="project-info">
+                <span class="project-type">GAME DEVELOPMENT</span>
+                <h3>بازی‌های رومیزی دیجیتال</h3>
+
+                <p>
+                    مشارکت در تبدیل بازی‌های رومیزی به نسخه‌های
+                    دیجیتال موبایل و کامپیوتر.
+                </p>
+
+                <div class="project-tags">
+                    <span>Unity</span>
+                    <span>C#</span>
+                    <span>UI</span>
+                </div>
+
+                <span class="project-role">
+                    نقش من: طراحی و پیاده‌سازی UI
+                </span>
+            </div>
+        </article>
+
+    </div>
+
+    <div class="preview-action">
+        <a href="projects.html" class="btn primary-btn">
+            مشاهده تمام نمونه‌کارها
+        </a>
+    </div>
+
+</section>
+
+</main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
